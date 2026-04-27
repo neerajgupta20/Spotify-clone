@@ -1,0 +1,48 @@
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #f5f5f5;
+}
+
+/* Header */
+header {
+  padding: 20px;
+  text-align: center;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+/* Container */
+.container {
+  max-width: 600px;
+  margin: auto;
+  padding: 10px;
+}
+
+/* Song Card */
+.song {
+  background: #fff;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.song:hover {
+  transform: translateY(-3px);
+}
+
+/* Song Title */
+.song p {
+  margin: 0;
+  font-weight: 600;
+}
+
+/* Audio */
+audio {
+  width: 100%;
+  margin-top: 10px;
+  outline: none;
+}
